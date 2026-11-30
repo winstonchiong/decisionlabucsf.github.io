@@ -2,6 +2,28 @@
 # file-type options: "pdf - published version" 
 #                  "pdf - author manuscript version (peer-reviewed & edited)"...
 
+- authors: "Narayan S, **Chiong W**."
+  title: "Speech restoration & mental surveillance as conflicting ethical concerns in neural speech-decoding research."
+  details: "Hastings Center Report. 2026 Sep-Oct; 56(5):15-24."
+  year: 2026
+  image: pubs_2026_speech-restoration-concerns.jpg
+  image-alt: ""Illustration of a human head in profile made of green circuit board patterns, with a puzzle-piece-shaped gap in the brain area, facing a microchip connected by glowing circuit lines."
+  image-credit: image by Steve A Johnson from Unsplash
+  pmid: 42949614 
+  pmcid: PMC13715635
+  open-access:    
+  doi: 10.1002/hast.70090
+  file: 
+  file-type: 
+  github:
+  biorxiv:
+  psyarxiv: 
+  content-share: 
+  preregistered: 
+  open-data: 
+  open-materials:
+  escholarship: https://escholarship.org/uc/item/7wr9b4xv 
+
 - authors: "**Friend J**, **Black V**, **Chiong W**."
   title: "AI use in dementia care requires engagement with patient and caregiver perspectives."
   details: "American Journal of Bioethics. 2026; 26(9):4-8."
